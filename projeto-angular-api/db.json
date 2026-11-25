@@ -1,0 +1,14 @@
+{
+    "usuarios":[
+        {
+            
+            "nome": "João",
+            "email": "joao@example.com"
+        },
+        {
+            
+            "nome": "Maria",
+            "email": "maria@example.com"
+        }
+    ]
+}
