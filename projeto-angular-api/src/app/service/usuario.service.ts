@@ -8,7 +8,7 @@ import { Observable } from 'rxjs/internal/Observable';
 })
 export class UsuarioService {
   private http = inject(HttpClient)
-  private apiUrl = 'http://localhost:3000/usuarios'
+  private apiUrl = 'http://localhost:8080/usuarios'
 
 // get 
   listar(): Observable<Usuario[]> {
