@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Cadastrar } from './cadastrar';
+import { Cadastar } from './cadastar';
 
-describe('Cadastrar', () => {
-  let component: Cadastrar;
-  let fixture: ComponentFixture<Cadastrar>;
+describe('Cadastar', () => {
+  let component: Cadastar;
+  let fixture: ComponentFixture<Cadastar>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Cadastrar],
+      imports: [Cadastar],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Cadastrar);
+    fixture = TestBed.createComponent(Cadastar);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
